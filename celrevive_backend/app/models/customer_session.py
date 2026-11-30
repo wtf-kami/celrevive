@@ -35,7 +35,7 @@ class CustomerSession(Base):
         CheckConstraint(
             "session_status IN ('STARTED', 'IMAGE_RECEIVED', 'PROCESSING', "
             "'QUESTIONNAIRE_COMPLETED', 'CONCERNS_COMBINED', "
-            "'RECOMMENDATION_GENERATED', 'RETURNED_TO_WIDGET', 'ABANDONED', "
+            "'RECOMMENDATION_GENERATED', 'RETURNED_TO_WIDGET', 'ORDER_PLACED', 'ABANDONED', "
             "'VALIDATION_FAILED', 'ANALYSIS_FAILED', 'ERROR')",
             name="ck_customer_session_status",
         ),
