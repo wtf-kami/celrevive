@@ -633,7 +633,6 @@ export default function RecommendationPage({ shopifyUser }) {
                   minHeight: '48px',
                   borderRadius: '9999px',
                   border: '1.5px solid #08060d',
-                  backgroundColor: isAddHovered ? '#08060d' : '#ffffff',
                   color: isAddHovered ? '#ffffff' : '#08060d',
                   fontSize: '13px',
                   fontWeight: 600,
@@ -643,7 +642,6 @@ export default function RecommendationPage({ shopifyUser }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '8px',
-                  transition: 'all 0.2s ease',
                   boxShadow: 'none',
                 }}
               >
